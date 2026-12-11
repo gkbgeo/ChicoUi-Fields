@@ -1,0 +1,116 @@
+{
+  "countries": [
+    { "id": "1", "name": "Brasil"       , "code": "BRA", "continent": "América do Sul"},
+    { "id": "2", "name": "Argentina"    , "code": "ARG", "continent": "América do Sul"},
+    { "id": "3", "name": "Chile"        , "code": "CHI", "continent": "América do Sul"},
+    { "id": "4", "name": "Uruguai"      , "code": "URU", "continent": "América do Sul"},
+    { "id": "5", "name": "França"       , "code": "FRA", "continent": "Europa"},
+    { "id": "6", "name": "Reino Unido"  , "code": "RUN", "continent": "Europa"},
+    { "id": "7", "name": "Espanha"      , "code": "ESP", "continent": "Europa"},
+    { "id": "8", "name": "Portugal"     , "code": "POR", "continent": "Europa"}
+  ],
+
+  "continents": [
+    { "id": "1", "name": "América do Sul" },
+    { "id": "2", "name": "Europa"         }
+  ],
+
+  "euro_countries": [
+    { "id": "1", "name": "França"       , "code": "FRA", "continent": "Europa"},
+    { "id": "2", "name": "Reino Unido"  , "code": "RUN", "continent": "Europa"},
+    { "id": "3", "name": "Espanha"      , "code": "ESP", "continent": "Europa"},
+    { "id": "4", "name": "Portugal"     , "code": "POR", "continent": "Europa"}
+  ],
+
+  "south_america_countries": [
+    { "id": "1", "name": "Brasil"       , "code": "BRA", "continent": "América do Sul"},
+    { "id": "2", "name": "Argentina"    , "code": "ARG", "continent": "América do Sul"},
+    { "id": "3", "name": "Chile"        , "code": "CHI", "continent": "América do Sul"},
+    { "id": "4", "name": "Uruguai"      , "code": "URU", "continent": "América do Sul"}
+  ],
+
+  
+  "leisure_activities": [
+    { "id": "1", "name": "Esportes e Aventura", "code": "ESP", "category": "Ar Livre" },
+    { "id": "2", "name": "Leitura e Estudos", "code": "LEI", "category": "Cultural" },
+    { "id": "3", "name": "Cinema e Séries", "code": "CIN", "category": "Entretenimento" },
+    { "id": "4", "name": "Jogos Eletrônicos", "code": "JOG", "category": "Digital" },
+    { "id": "5", "name": "Culinária e Gastronomia", "code": "CUL", "category": "Hobby" },
+    { "id": "6", "name": "Música e Dança", "code": "MUS", "category": "Cultural" },
+    { "id": "7", "name": "Viagens e Turismo", "code": "VIA", "category": "Ar Livre" },
+    { "id": "8", "name": "Artesanato e Manuais", "code": "ART", "category": "Hobby" }
+  ],
+
+
+  "users": [
+    { "id": "1", "firstName": "Cláudio", "lastName": "Fonseca", "age": "28", "gender": "male" },
+    { "id": "2", "firstName": "Jorge", "lastName": "Siqueira", "age": "33", "gender": "male" },
+    { "id": "3", "firstName": "Vanessa", "lastName": "Menezes", "age": "19", "gender": "female" },
+    { "id": "4", "firstName": "Márcia", "lastName": "Flores", "age": "52", "gender": "female" },
+    { "id": "5", "firstName": "Lucas", "lastName": "Oliveira", "age": "24", "gender": "male" },
+    { "id": "6", "firstName": "Beatriz", "lastName": "Santos", "age": "31", "gender": "female" },
+    { "id": "7", "firstName": "Gabriel", "lastName": "Costa", "age": "27", "gender": "male" },
+    { "id": "8", "firstName": "Larissa", "lastName": "Souza", "age": "22", "gender": "female" },
+    { "id": "9", "firstName": "Matheus", "lastName": "Rodrigues", "age": "35", "gender": "male" },
+    { "id": "10", "firstName": "Juliana", "lastName": "Alves", "age": "29", "gender": "female" },
+    { "id": "11", "firstName": "Rafael", "lastName": "Pereira", "age": "41", "gender": "male" },
+    { "id": "12", "firstName": "Camila", "lastName": "Lima", "age": "26", "gender": "female" },
+    { "id": "13", "firstName": "Bruno", "lastName": "Gomes", "age": "30", "gender": "male" },
+    { "id": "14", "firstName": "Fernanda", "lastName": "Martins", "age": "38", "gender": "female" },
+    { "id": "15", "firstName": "Thiago", "lastName": "Barbosa", "age": "25", "gender": "male" },
+    { "id": "16", "firstName": "Mariana", "lastName": "Rocha", "age": "23", "gender": "female" },
+    { "id": "17", "firstName": "Diego", "lastName": "Dias", "age": "34", "gender": "male" },
+    { "id": "18", "firstName": "Natália", "lastName": "Monteiro", "age": "27", "gender": "female" },
+    { "id": "19", "firstName": "Rodrigo", "lastName": "Cardoso", "age": "45", "gender": "male" },
+    { "id": "20", "firstName": "Amanda", "lastName": "Teixeira", "age": "21", "gender": "female" },
+    { "id": "21", "firstName": "Felipe", "lastName": "Correia", "age": "29", "gender": "male" },
+    { "id": "22", "firstName": "Bruna", "lastName": "Ribeiro", "age": "32", "gender": "female" },
+    { "id": "23", "firstName": "Leonardo", "lastName": "Carvalho", "age": "36", "gender": "male" },
+    { "id": "24", "firstName": "Letícia", "lastName": "Araújo", "age": "24", "gender": "female" },
+    { "id": "25", "firstName": "Gustavo", "lastName": "Pinto", "age": "33", "gender": "male" },
+    { "id": "26", "firstName": "Renata", "lastName": "Cavalcanti", "age": "40", "gender": "female" },
+    { "id": "27", "firstName": "Alexandre", "lastName": "Melo", "age": "39", "gender": "male" },
+    { "id": "28", "firstName": "Tatiane", "lastName": "Barros", "age": "28", "gender": "female" },
+    { "id": "29", "firstName": "Eduardo", "lastName": "Campos", "age": "42", "gender": "male" },
+    { "id": "30", "firstName": "Priscila", "lastName": "Farias", "age": "31", "gender": "female" },
+    { "id": "31", "firstName": "Vinicius", "lastName": "Nogueira", "age": "22", "gender": "male" },
+    { "id": "32", "firstName": "Patrícia", "lastName": "Freitas", "age": "37", "gender": "female" },
+    { "id": "33", "firstName": "Daniel", "lastName": "Azevedo", "age": "26", "gender": "male" },
+    { "id": "34", "firstName": "Jéssica", "lastName": "Macedo", "age": "25", "gender": "female" },
+    { "id": "35", "firstName": "Leandro", "lastName": "Vieira", "age": "30", "gender": "male" },
+    { "id": "36", "firstName": "Tatiana", "lastName": "Ramos", "age": "29", "gender": "female" },
+    { "id": "37", "firstName": "Marcos", "lastName": "Moreira", "age": "48", "gender": "male" },
+    { "id": "38", "firstName": "Simone", "lastName": "Pacheco", "age": "43", "gender": "female" },
+    { "id": "39", "firstName": "Vitor", "lastName": "Peixoto", "age": "21", "gender": "male" },
+    { "id": "40", "firstName": "Carla", "lastName": "Borges", "age": "34", "gender": "female" },
+    { "id": "41", "firstName": "Anderson", "lastName": "Nunes", "age": "35", "gender": "male" },
+    { "id": "42", "firstName": "Luana", "lastName": "Machado", "age": "27", "gender": "female" },
+    { "id": "43", "firstName": "Renato", "lastName": "Santana", "age": "39", "gender": "male" },
+    { "id": "44", "firstName": "Bianca", "lastName": "Queiroz", "age": "23", "gender": "female" },
+    { "id": "45", "firstName": "Samuel", "lastName": "Duarte", "age": "28", "gender": "male" },
+    { "id": "46", "firstName": "Carolina", "lastName": "Fogaça", "age": "32", "gender": "female" },
+    { "id": "47", "firstName": "Igor", "lastName": "Magalhães", "age": "26", "gender": "male" },
+    { "id": "48", "firstName": "Flávia", "lastName": "Neves", "age": "36", "gender": "female" },
+    { "id": "49", "firstName": "Otávio", "lastName": "Reis", "age": "44", "gender": "male" },
+    { "id": "50", "firstName": "Débora", "lastName": "Lacerda", "age": "30", "gender": "female" }
+  ],
+
+  "contactType": [
+    { "id": "1", "name": "Whatsapp"},
+    { "id": "2", "name": "E-mail"}
+  ],
+
+  "whatsAppType": [
+    { "id": "1", "name": "personal"},
+    { "id": "2", "name": "corporative"}
+  ],
+
+  "mailType": [
+    { "id": "1", "name": "personal"},
+    { "id": "2", "name": "corporative"}
+  ]
+
+
+
+
+}
